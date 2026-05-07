@@ -26,6 +26,7 @@ SECRET_KEY = 'django-insecure-_k*shypr1qhnab$(f+h@26*tvl8h^=)5x+-r!gnrtbgd0l1s=h
 DEBUG = True
 
 ALLOWED_HOSTS = []
+X_FRAME_OPTIONS = 'ALLOWALL'
 
 
 # Application definition
